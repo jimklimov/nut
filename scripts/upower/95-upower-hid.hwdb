@@ -220,6 +220,11 @@ usb:v3746pFFFF*
  UPOWER_BATTERY_TYPE=ups
  UPOWER_VENDOR=EcoFlow
 
+# Fenice Power Co., Ltd.
+usb:v3876pFFFF*
+ UPOWER_BATTERY_TYPE=ups
+ UPOWER_VENDOR=Fenice Power Co., Ltd.
+
 # Powervar
 usb:v4234p0002*
  UPOWER_BATTERY_TYPE=ups
